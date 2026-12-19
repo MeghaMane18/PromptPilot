@@ -1,6 +1,7 @@
 fastapi
 uvicorn
 streamlit
+streamlit-option-menu
 groq
 python-dotenv
 pydantic
